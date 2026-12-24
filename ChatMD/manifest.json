@@ -1,0 +1,10 @@
+{
+ "manifest_version": 3,
+ "name": "ChatMD • Select & Export",
+ "version": "1.0.0",
+ "description": "Select messages or highlighted passages and save Markdown locally.",
+ "content_scripts": [{
+   "matches":["https://chatgpt.com/*"],
+   "js":["turndown.js","turndown-plugin-gfm.js","chat.js"]
+ }]
+}
